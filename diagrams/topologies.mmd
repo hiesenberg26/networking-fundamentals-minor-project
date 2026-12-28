@@ -1,0 +1,28 @@
+flowchart TB
+  subgraph BUS[Bus]
+    B0((PC1)) --- BB[Shared backbone] --- B1((PC2))
+    B2((PC3)) --- BB
+  end
+  subgraph STAR[Star]
+    SW[Central switch] --- S1((PC1))
+    SW --- S2((PC2))
+    SW --- S3((PC3))
+  end
+  subgraph RING[Ring]
+    R1((Node 1)) --- R2((Node 2)) --- R3((Node 3)) --- R4((Node 4)) --- R1
+  end
+  subgraph MESH[Full mesh example]
+    M1((A)) --- M2((B))
+    M1 --- M3((C))
+    M1 --- M4((D))
+    M2 --- M3
+    M2 --- M4
+    M3 --- M4
+  end
+  subgraph HYBRID[Hybrid: interconnected stars]
+    HSW1[Switch A] --- H1((PC))
+    HSW1 --- H2((PC))
+    HSW1 --- HSW2[Switch B]
+    HSW2 --- H3((PC))
+    HSW2 --- H4((PC))
+  end

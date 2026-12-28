@@ -1,0 +1,7 @@
+Prepared: 28 December 2026
+Student: Sai Kashik
+College: CVR College
+Course: Cyber Security
+
+This repository includes a PDF report and editable source materials. It is a worked project template.
+Student must complete the actual lab, add screenshots, replace placeholders with actual results, and verify mentor-provided scenario inputs before submission.

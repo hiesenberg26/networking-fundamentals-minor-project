@@ -1,0 +1,14 @@
+! Example only; adapt interface names and lab routing.
+interface g0/0
+ ip address 192.168.50.1 255.255.255.0
+ ip nat inside
+ no shutdown
+exit
+interface g0/1
+ ip address 203.0.113.2 255.255.255.252
+ ip nat outside
+ no shutdown
+exit
+ip nat inside source static 192.168.50.10 198.51.100.10
+show ip nat translations
+show ip nat statistics
